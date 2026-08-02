@@ -220,3 +220,4 @@ exec --no-startup-id xset -dpms
 exec --no-startup-id xset s noblank
 # فتح الحافظة باختصار mod+v باستخدام ثيم Rofi
 bindsym $mod+b exec --no-startup-id env CM_LAUNCHER=rofi clipmenu
+exec_always --no-startup-id xinput set-prop 22 "Libinput Accel Speed" -0.9
